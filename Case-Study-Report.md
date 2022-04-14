@@ -7,9 +7,7 @@ Eventually in 2017, a judge dismissed Bate’s murder charge because of nolle pr
 
 PART 2) PERSONAL ETHICS: 
 
-For me personally, I do believe a user’s communication to Alexa is subject to protection under the First Amendment rights. Just as Amazon stated, “protection is the right to browse and purchase expressive materials anonymously, without fear of government discovery.” I do also believe Amazon should provide audio recordings and transcripts if there is a strong and valid reason to do so. However, in the specific case of Arkansas v. Bates, I do not think the Arkansas police had sufficient reason to obtain Bate’s recordings and transcripts. 
-        
-- need your guy's opinion, or if same then we'll just keep this 
+For me personally, I do believe a user’s communication to Alexa is subject to protection under the First Amendment rights. Just as Amazon stated, “protection is the right to browse and purchase expressive materials anonymously, without fear of government discovery.” One aspect that may be important is if Alexa can truly be considered an "expressive material", or is closer in relation to a simple tool. The group agrees Amazon should provide audio recordings and transcripts if there is a strong and valid reason to do so. However, in the specific case of Arkansas v. Bates, we do not think the Arkansas police had sufficient reason to obtain Bate’s recordings and transcripts. 
 
 PART 3) PROFESSIONAL ETHICS: 
 
@@ -23,7 +21,7 @@ The professional organization we are choosing is the Association for Computing M
 The ACM values fundamental human rights, the health and safety of everyone involved, using personal information without violating the rights, and confidentiality of client data. From these principles, they would have agreed with Amazon's statements that a user's communication to Alexa is subject to the protection under the First Amendment right and would not have released the audio recordings and transcripts to the Arkansas police.
 
 PART 4) COMPARE: 
-My personal response is the same with the ACM. 
+Our group's response is the same with the ACM. 
 
 PART 5) REFERENCES: ACM citation 
 
